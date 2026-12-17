@@ -13,12 +13,13 @@ Por aqui eu guardo as ferramentas que construo para trabalhar melhor, principalm
 
 ### Trajetória
 
-| | |
-|---|---|
-| **Santander Brasil** | Comunicação e estratégia em Seguros & Assistências |
-| **Agência Amper** | Diretor de Arte em projetos para Fini, Brahma e BMG |
-| **Neat** | Cofundador de uma agência de marketing digital com foco em neuromarketing *(em pausa)* |
-| **DAMA-USP** | Identidade visual, key visuals e comunicação de eventos do Diretório Acadêmico de Marketing |
+**Santander Brasil** &nbsp;·&nbsp; Comunicação e estratégia em Seguros & Assistências
+
+**Agência Amper** &nbsp;·&nbsp; Diretor de Arte em projetos para Fini, Brahma e BMG
+
+**Neat** &nbsp;·&nbsp; Cofundador de uma agência de marketing digital com foco em neuromarketing *(em pausa)*
+
+**DAMA-USP** &nbsp;·&nbsp; Identidade visual, key visuals e comunicação de eventos do Diretório Acadêmico de Marketing
 
 <br>
 
